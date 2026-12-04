@@ -1,0 +1,32 @@
+SHIPMENT POLICY
+
+1. Processing time
+Paid orders are prepared and shipped within 2 business days. Business days are Sunday to Thursday, excluding public holidays.
+
+2. Delivery time (after the order is shipped)
+- Tel Aviv, Herzliya, Petah Tikva, Rishon LeZion, Netanya, Ashdod: 1 to 3 business days.
+- Jerusalem, Haifa, Beer Sheva: 2 to 4 business days.
+- Eilat and all other locations: 3 to 7 business days.
+
+3. Shipping fees
+- Orders with a product total of 300 or more: free shipping.
+- Orders below 300: a flat fee of 30.
+
+4. Order status
+- Pending: the order was received and is waiting for payment.
+- Paid: payment was received and the order is being prepared.
+- Shipped: the order is on its way.
+- Delivered: the order reached the delivery address.
+- Cancelled: the order was cancelled and will not be shipped.
+
+5. Changing the delivery address
+The address can be changed only before the order is shipped.
+
+6. Failed delivery
+If delivery fails, the courier makes one more attempt. If that also fails, the order is returned to us and we contact you. Sending it again requires a new shipping fee.
+
+7. Delayed or missing orders
+If your order has not arrived 3 business days after the latest expected date, contact customer service with your order number. If the order is confirmed lost, you may choose a replacement or a full refund.
+
+8. Damaged packages
+Report damage within 48 hours of delivery and include photos of the package and the product.
